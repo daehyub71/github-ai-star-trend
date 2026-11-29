@@ -1,0 +1,104 @@
+{
+  "runs": [
+    {
+      "cap_usd": 10.0,
+      "llm_calls": 50,
+      "spent_usd": 4.2832,
+      "started": "2026-11-29T01:06:46Z",
+      "status": "ok",
+      "steps": [
+        {
+          "name": "contract",
+          "seconds": 2.3,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "discover",
+          "seconds": 3428.0,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "stars",
+          "seconds": 268.4,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "rank",
+          "seconds": 8.5,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "classify",
+          "seconds": 333.9,
+          "spent_usd": 0.307,
+          "status": "ok"
+        },
+        {
+          "name": "rank-ai",
+          "seconds": 3.2,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "trends",
+          "seconds": 0.1,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "evidence",
+          "seconds": 544.8,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "analyze",
+          "seconds": 670.9,
+          "spent_usd": 2.5069,
+          "status": "ok"
+        },
+        {
+          "name": "check",
+          "seconds": 0.1,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "brief",
+          "seconds": 17.0,
+          "spent_usd": 0.1235,
+          "status": "ok"
+        },
+        {
+          "name": "export",
+          "seconds": 1.5,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "blog",
+          "seconds": 455.0,
+          "spent_usd": 1.3458,
+          "status": "ok"
+        },
+        {
+          "name": "notion",
+          "seconds": 61.3,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "archive",
+          "seconds": 1.0,
+          "spent_usd": 0.0,
+          "status": "ok"
+        }
+      ]
+    }
+  ],
+  "week": "2026-11-21"
+}

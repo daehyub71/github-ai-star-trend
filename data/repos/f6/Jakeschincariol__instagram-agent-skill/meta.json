@@ -13,6 +13,12 @@
     "status": "ok",
     "type": "도구/라이브러리"
   },
+  "created": "2026-09-13",
+  "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+  "first_seen": "2026-11-21",
   "full_name": "Jakeschincariol/instagram-agent-skill",
-  "id": 1368447577
+  "id": 1368447577,
+  "language": "Python",
+  "last_seen": "2026-11-21",
+  "topics": []
 }

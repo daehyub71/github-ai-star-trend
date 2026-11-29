@@ -1,0 +1,42 @@
+{
+  "classify": {
+    "at": "2026-11-29",
+    "attempts": 1,
+    "category": "ai-apps",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "dbcd092921fc7397",
+    "is_ai": true,
+    "reason": "A desk panel app that advertises AI coding session monitoring, quota tracking, and permission prompts for Claude Code/Codex among its features.",
+    "secondary": "coding-agent",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-07",
+  "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+  "first_seen": "2026-11-21",
+  "full_name": "ersinkoc/phonebox",
+  "id": 1449548089,
+  "language": "JavaScript",
+  "last_seen": "2026-11-21",
+  "topics": [
+    "android",
+    "claude-code",
+    "codex",
+    "dashboard",
+    "desk-panel",
+    "dotnet",
+    "home-assistant",
+    "linux",
+    "macos",
+    "old-phone",
+    "smart-stack",
+    "stream-deck",
+    "system-monitor",
+    "tailscale",
+    "webhooks",
+    "widgets",
+    "windows"
+  ]
+}

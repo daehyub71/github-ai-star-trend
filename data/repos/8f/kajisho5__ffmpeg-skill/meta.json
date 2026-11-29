@@ -13,6 +13,33 @@
     "status": "ok",
     "type": "도구/라이브러리"
   },
+  "created": "2026-09-03",
+  "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+  "first_seen": "2026-11-21",
   "full_name": "kajisho5/ffmpeg-skill",
-  "id": 1356077516
+  "id": 1356077516,
+  "language": "Python",
+  "last_seen": "2026-11-21",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "audio-processing",
+    "captions",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "cursor",
+    "ffmpeg",
+    "gemini-cli-extension",
+    "loudness-normalization",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "python",
+    "subtitles",
+    "transcoding",
+    "video",
+    "video-editing",
+    "whisper"
+  ]
 }

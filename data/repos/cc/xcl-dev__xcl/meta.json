@@ -1,0 +1,29 @@
+{
+  "classify": {
+    "at": "2026-11-29",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "37f0825c59a5b4a5",
+    "is_ai": false,
+    "reason": "An Xbox game compatibility layer for Windows with no AI features, so it is general software rather than an AI project.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-20",
+  "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+  "first_seen": "2026-11-21",
+  "full_name": "xcl-dev/xcl",
+  "id": 1465852099,
+  "language": "Rust",
+  "last_seen": "2026-11-21",
+  "topics": [
+    "d3d12",
+    "gdk",
+    "rdna2",
+    "xbox"
+  ]
+}

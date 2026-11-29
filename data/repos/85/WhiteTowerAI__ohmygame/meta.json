@@ -1,0 +1,41 @@
+{
+  "classify": {
+    "at": "2026-11-29",
+    "attempts": 1,
+    "category": "coding-agent",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "5d47fa6ef1254b57",
+    "is_ai": true,
+    "reason": "Desktop AI game studio where an agent writes game code and generates multimodal assets, also exposing MCP.",
+    "secondary": "multimodal",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-08-11",
+  "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
+  "first_seen": "2026-11-21",
+  "full_name": "WhiteTowerAI/ohmygame",
+  "id": 1330417082,
+  "language": "TypeScript",
+  "last_seen": "2026-11-21",
+  "topics": [
+    "ai-coding",
+    "ai-coding-agent",
+    "ai-game-design",
+    "ai-game-dev",
+    "ai-game-development",
+    "ai-image",
+    "ai-video",
+    "canvas",
+    "game-ai",
+    "game-assets",
+    "game-development",
+    "gamedev",
+    "open-game",
+    "open-google-playground",
+    "pi-agent",
+    "pi-coding-agent-theme"
+  ]
+}

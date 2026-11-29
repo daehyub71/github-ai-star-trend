@@ -1,0 +1,32 @@
+{
+  "classify": {
+    "at": "2026-11-29",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "0c03b8a5d4db8823",
+    "is_ai": false,
+    "reason": "An iPhone location simulation app for testing with no AI features.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-09-04",
+  "description": "Choose, test and move an iPhone’s reported location. Available for independent sideloading.",
+  "first_seen": "2026-11-21",
+  "full_name": "seanhowarthdev/Roam-Control",
+  "id": 1357282163,
+  "language": null,
+  "last_seen": "2026-11-21",
+  "topics": [
+    "developer-tools",
+    "ios",
+    "iphone",
+    "location-simulation",
+    "mapkit",
+    "swiftui",
+    "testing"
+  ]
+}

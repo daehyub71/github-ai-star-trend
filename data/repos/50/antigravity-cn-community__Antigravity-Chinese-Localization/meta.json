@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-11-29",
+    "attempts": 1,
+    "category": "coding-agent",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "509cd47bf3f375c6",
+    "is_ai": true,
+    "reason": "A Chinese localization patch for Google Antigravity, an AI coding agent IDE, extending the coding-agent tool.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-05-25",
+  "description": "antigravity一键汉化",
+  "first_seen": "2026-11-21",
+  "full_name": "antigravity-cn-community/Antigravity-Chinese-Localization",
+  "id": 1248716248,
+  "language": "JavaScript",
+  "last_seen": "2026-11-21",
+  "topics": []
+}

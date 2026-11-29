@@ -13,6 +13,33 @@
     "status": "ok",
     "type": "도구/라이브러리"
   },
+  "created": "2026-10-29",
+  "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+  "first_seen": "2026-11-21",
   "full_name": "mdiri-ai/SoduWork",
-  "id": 1437869585
+  "id": 1437869585,
+  "language": "JavaScript",
+  "last_seen": "2026-11-21",
+  "topics": [
+    "agent-harness",
+    "agent-orchestration",
+    "agent-workflows",
+    "ai-agents",
+    "ai-workflows",
+    "anti-slop",
+    "claude-code",
+    "codex",
+    "deepseek",
+    "electron",
+    "fastapi",
+    "harness",
+    "human-in-the-loop",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "opencode",
+    "plugin-system",
+    "self-hosted",
+    "team-collaboration"
+  ]
 }

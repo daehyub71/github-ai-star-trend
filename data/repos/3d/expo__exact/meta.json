@@ -1,0 +1,38 @@
+{
+  "classify": {
+    "at": "2026-11-29",
+    "attempts": 1,
+    "category": "mcp-tools",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "64496e1da11e071c",
+    "is_ai": true,
+    "reason": "A cross-platform app framework whose pitch is being agent native, built so coding agents can build, run, see, operate, and verify apps through an agent driver.",
+    "secondary": "coding-agent",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-02",
+  "description": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms. ",
+  "first_seen": "2026-11-21",
+  "full_name": "expo/exact",
+  "id": 1442385098,
+  "language": "Rust",
+  "last_seen": "2026-11-21",
+  "topics": [
+    "ai-agents",
+    "appkit",
+    "coding-agents",
+    "cross-platform",
+    "css",
+    "ios",
+    "linux",
+    "macos",
+    "native-apps",
+    "rust",
+    "swift",
+    "uikit",
+    "web"
+  ]
+}

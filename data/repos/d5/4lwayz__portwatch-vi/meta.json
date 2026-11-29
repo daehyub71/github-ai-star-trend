@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-11-29",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "743f213b7f03a87f",
+    "is_ai": false,
+    "reason": "A static site and scraper tracking GTA VI PC port efforts, with no AI features advertised.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-21",
+  "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+  "first_seen": "2026-11-21",
+  "full_name": "4lwayz/portwatch-vi",
+  "id": 1467035512,
+  "language": "JavaScript",
+  "last_seen": "2026-11-21",
+  "topics": []
+}

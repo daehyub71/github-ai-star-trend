@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-11-29",
+    "attempts": 1,
+    "category": "agent-skills",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "a3d9468669c359cd",
+    "is_ai": true,
+    "reason": "A Claude Code skill (SKILL.md with templates) that guides the agent to produce animated video shorts with three.js and Remotion.",
+    "secondary": "multimodal",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-01",
+  "description": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion",
+  "first_seen": "2026-11-21",
+  "full_name": "mromidev/claude-animated-shorts",
+  "id": 1441526188,
+  "language": "TypeScript",
+  "last_seen": "2026-11-21",
+  "topics": []
+}

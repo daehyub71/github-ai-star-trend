@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-11-29",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "5c410ebf5e244159",
+    "is_ai": false,
+    "reason": "An Android app that uninstalls carrier telemetry components via Shizuku, with no AI features of its own.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-11",
+  "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+  "first_seen": "2026-11-21",
+  "full_name": "Eynnzerr/TelemetryCleaner",
+  "id": 1453604719,
+  "language": "Kotlin",
+  "last_seen": "2026-11-21",
+  "topics": []
+}

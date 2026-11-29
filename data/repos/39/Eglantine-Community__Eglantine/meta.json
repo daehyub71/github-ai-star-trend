@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-11-09",
+    "at": "2026-11-29",
     "attempts": 1,
     "category": null,
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "8a616686c700b2b2",
+    "input_hash": "2caee3c66444a288",
     "is_ai": false,
-    "reason": "A Nintendo Switch 2 emulator written in C++ with no AI features.",
+    "reason": "A Switch 2 game console emulator with no AI features.",
     "secondary": null,
     "status": "ok",
     "type": "도구/라이브러리"

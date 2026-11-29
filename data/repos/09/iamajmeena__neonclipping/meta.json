@@ -1,0 +1,41 @@
+{
+  "classify": {
+    "at": "2026-11-29",
+    "attempts": 1,
+    "category": "multimodal",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "a10a1e52ec413e8a",
+    "is_ai": true,
+    "reason": "Local AI video clipping tool using Whisper transcription and Ollama LLM scoring to generate captioned vertical clips.",
+    "secondary": "local-llm",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-19",
+  "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
+  "first_seen": "2026-11-21",
+  "full_name": "iamajmeena/neonclipping",
+  "id": 1463963309,
+  "language": "Python",
+  "last_seen": "2026-11-21",
+  "topics": [
+    "ai-video-clipper",
+    "clipping",
+    "faster-whisper",
+    "ffmpeg",
+    "gameplay-clipper",
+    "local-llm",
+    "ollama",
+    "open-source-video-editor",
+    "opusclip-alternative",
+    "shorts",
+    "twitch-clips",
+    "vertical-video",
+    "video",
+    "whisper",
+    "youtube-shorts-generator",
+    "yt-dlp"
+  ]
+}

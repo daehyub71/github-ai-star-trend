@@ -1,0 +1,31 @@
+{
+  "classify": {
+    "at": "2026-11-29",
+    "attempts": 1,
+    "category": "agent-skills",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "3d281c01f72b6ba6",
+    "is_ai": true,
+    "reason": "An agent skill (SKILL.md/prompt) guiding agents to optimize local LLM inference serving speed.",
+    "secondary": "inference",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-16",
+  "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+  "first_seen": "2026-11-21",
+  "full_name": "sybil-solutions/inference-optimisation-skill",
+  "id": 1460417668,
+  "language": "Python",
+  "last_seen": "2026-11-21",
+  "topics": [
+    "agent-skill",
+    "benchmarking",
+    "claude-code",
+    "inference",
+    "llm",
+    "speculative-decoding"
+  ]
+}
