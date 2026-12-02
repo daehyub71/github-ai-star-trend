@@ -5,7 +5,7 @@ English | [한국어](README_KO.md)
 > Weekly GitHub star trends → an **AI trend briefing** plus **evidence-backed repository cards**.
 > A personal, work-in-progress project built with Claude Code. Project documents (`docs/`) are written in Korean.
 
-**Live site: <https://github-ai-star-trend.vercel.app>** — weekly rankings, repository cards and the weekly briefing.
+**Live site: <https://github-ai-star-trend.50vibelog.workers.dev>** — weekly rankings, repository cards and the weekly briefing.
 Cards and briefings are AI-written summaries that no person has reviewed; every claim links to its source, and the numbers come from the GitHub API.
 
 ## Why

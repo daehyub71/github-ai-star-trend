@@ -34,7 +34,7 @@ flowchart LR
 
     DATA[("data/<br/>정본 · 평문")]
     REL[("GitHub Releases<br/>근거 원문 + LLM 로그")]
-    WEB["Vercel<br/>Next.js 빌드<br/>All Deployments 보호"]
+    WEB["Cloudflare Workers<br/>정적 파일(맥에서 빌드)<br/>noindex 머리글 · 결정 73"]
 
     S & C & R & A & B & X --> DATA
     V --> REL

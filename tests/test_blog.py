@@ -251,8 +251,8 @@ def test_blog_render_follows_the_agreed_layout(bi):
     assert tags.startswith("#깃허브AI트렌드") and "#로컬LLM" in tags and tags.endswith("#50VibeLog")
     # 사이트 주소는 함께 보기에만(결정 56 공개 뒤 2026-10-30 사용자 — 검색 노출은 여전히 안 함)
     see_also = body[body.index("### 함께 보기"):body.index("글 모음")]
-    assert "▶ 주간 트렌드 사이트 : https://github-ai-star-trend.vercel.app\n" in see_also
-    assert body.count("vercel.app") == 1
+    assert "▶ 주간 트렌드 사이트 : https://github-ai-star-trend.50vibelog.workers.dev\n" in see_also
+    assert body.count("workers.dev") == 1
     assert res.excluded == ()
 
 

@@ -28,7 +28,7 @@ STATUS = "상태"
 DRAFT = "초안"
 STATUS_OPTIONS = (("초안", "gray", "To-do"), ("검토 중", "blue", "In progress"),
                   ("승인", "purple", "In progress"), ("게시됨", "green", "Complete"))
-SITE_URL = "https://github-ai-star-trend.vercel.app"
+SITE_URL = "https://github-ai-star-trend.50vibelog.workers.dev"
 AXES = (("gain", "지금 뜨는 저장소"), ("fresh", "새로 뜨는 저장소"), ("growth", "규모 대비 급성장"),
         ("total", "누적 스타 TOP"))
 TOP = 5                     # 주간 페이지의 축별 요약 줄 수
