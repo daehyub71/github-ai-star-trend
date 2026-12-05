@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": "agent-skills",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "2866d92d90c33477",
+    "is_ai": true,
+    "reason": "An installable agent skill teaching coding agents to build papercraft-style games, scenes and animations.",
+    "secondary": "multimodal",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-21",
+  "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+  "first_seen": "2026-11-28",
+  "full_name": "xikhar/papercraft",
+  "id": 1466035287,
+  "language": "JavaScript",
+  "last_seen": "2026-11-28",
+  "topics": []
+}

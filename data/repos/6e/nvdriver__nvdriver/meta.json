@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "0d5b9498a0f1ee8c",
+    "is_ai": false,
+    "reason": "A Rust Linux kernel driver for NVIDIA GPUs; it is general system software that supports CUDA workloads but is not about building or running AI models itself.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-27",
+  "description": null,
+  "first_seen": "2026-11-28",
+  "full_name": "nvdriver/nvdriver",
+  "id": 1474889702,
+  "language": "Rust",
+  "last_seen": "2026-11-28",
+  "topics": []
+}

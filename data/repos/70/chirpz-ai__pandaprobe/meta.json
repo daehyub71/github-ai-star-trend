@@ -1,0 +1,37 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": "llmops",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "d16c9468bc371717",
+    "is_ai": true,
+    "reason": "Open-source platform for tracing, evaluating, and monitoring AI agents across frameworks like LangGraph and CrewAI.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2025-12-16",
+  "description": "open source agent engineering platform: traces, evals, and metrics to debug and improve your AI agents. Integrates with LangGraph, CrewAI, Claude Agent SDK, and more. ",
+  "first_seen": "2026-11-28",
+  "full_name": "chirpz-ai/pandaprobe",
+  "id": 1117298172,
+  "language": "Python",
+  "last_seen": "2026-11-28",
+  "topics": [
+    "agent-engineering",
+    "agent-evaluation",
+    "agent-observability",
+    "agentic-ai",
+    "claude-agent-sdk",
+    "crewai",
+    "langgraph",
+    "monitoring",
+    "open-source",
+    "openai-agents-sdk",
+    "self-hosted",
+    "tracing"
+  ]
+}

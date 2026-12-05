@@ -1,0 +1,33 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": "mcp-tools",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "d94435026e0feda1",
+    "is_ai": true,
+    "reason": "A headless 3D modeling engine explicitly built for AI agents with an MCP server interface.",
+    "secondary": "multimodal",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-02",
+  "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+  "first_seen": "2026-11-28",
+  "full_name": "wrong-nebula/forma",
+  "id": 1481116531,
+  "language": "Rust",
+  "last_seen": "2026-11-28",
+  "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp",
+    "rust",
+    "step"
+  ]
+}

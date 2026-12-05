@@ -13,6 +13,12 @@
     "status": "ok",
     "type": "도구/라이브러리"
   },
+  "created": "2026-11-12",
+  "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+  "first_seen": "2026-11-28",
   "full_name": "ZiChuanLan/freebie-radar",
-  "id": 1455066549
+  "id": 1455066549,
+  "language": "TypeScript",
+  "last_seen": "2026-11-28",
+  "topics": []
 }

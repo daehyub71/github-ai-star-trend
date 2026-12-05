@@ -1,0 +1,31 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "dc156c98f0e1282d",
+    "is_ai": false,
+    "reason": "A Rust GPU-rendered Windows file explorer with no advertised AI features.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-08",
+  "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+  "first_seen": "2026-11-28",
+  "full_name": "Koimsurai/Arke",
+  "id": 1450525814,
+  "language": "Rust",
+  "last_seen": "2026-11-28",
+  "topics": [
+    "file-explorer",
+    "file-manager",
+    "gpui",
+    "rust",
+    "windows",
+    "windows-11"
+  ]
+}

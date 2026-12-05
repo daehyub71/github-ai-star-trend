@@ -1,0 +1,18 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "16faff6e5d3f2a8d",
+    "is_ai": false,
+    "reason": "A Flutter multi-platform video streaming app with no advertised AI features.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "full_name": "Xanerix/guoapp",
+  "id": 1401569410
+}

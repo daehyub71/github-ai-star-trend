@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "d69bf7e0fa88965d",
+    "is_ai": false,
+    "reason": "An iOS location-spoofing app built on a virtual accessory with no AI features.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-25",
+  "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+  "first_seen": "2026-11-28",
+  "full_name": "Reukix/Reloc",
+  "id": 1472124387,
+  "language": "Swift",
+  "last_seen": "2026-11-28",
+  "topics": []
+}

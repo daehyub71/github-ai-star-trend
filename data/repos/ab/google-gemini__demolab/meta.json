@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": "agent-skills",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "65662d798d123cdc",
+    "is_ai": true,
+    "reason": "A collection of agent skills and prompts from the Gemini team for coding agents, covering frontend design and deep research.",
+    "secondary": "coding-agent",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-10-20",
+  "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+  "first_seen": "2026-11-28",
+  "full_name": "google-gemini/demolab",
+  "id": 1426842914,
+  "language": null,
+  "last_seen": "2026-11-28",
+  "topics": []
+}

@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": "mcp-tools",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "007b5702d9aad7dc",
+    "is_ai": true,
+    "reason": "A Mac video editor that advertises AI-driven editing and exposes an MCP interface so Claude and ChatGPT can edit projects directly.",
+    "secondary": "ai-apps",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-16",
+  "description": "Fast and powerful video editing for Mac",
+  "first_seen": "2026-11-28",
+  "full_name": "robbietilton/Editroom",
+  "id": 1459487673,
+  "language": "Swift",
+  "last_seen": "2026-11-28",
+  "topics": []
+}

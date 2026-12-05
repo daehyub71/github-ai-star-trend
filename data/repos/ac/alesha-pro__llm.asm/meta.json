@@ -1,0 +1,39 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": "inference",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "119e60619ff1d4c3",
+    "is_ai": true,
+    "reason": "A bare-metal assembly GPU inference engine and OS that runs a Qwen MoE LLM locally on an RTX 3090.",
+    "secondary": "local-llm",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-25",
+  "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+  "first_seen": "2026-11-28",
+  "full_name": "alesha-pro/llm.asm",
+  "id": 1471422729,
+  "language": "Assembly",
+  "last_seen": "2026-11-28",
+  "topics": [
+    "assembly",
+    "avx2",
+    "bare-metal",
+    "gpu",
+    "llm",
+    "machine-learning",
+    "nasm",
+    "nvidia",
+    "osdev",
+    "qwen",
+    "rtx3090",
+    "sass",
+    "transformer",
+    "x86-64"
+  ]
+}

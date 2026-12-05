@@ -1,0 +1,34 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": "coding-agent",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "4c7d7fea0e390c51",
+    "is_ai": true,
+    "reason": "A UI customization suite for Google's Antigravity AI coding IDE that adds model picker, context quota, reasoning effort and chain-of-thought translation features.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-17",
+  "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+  "first_seen": "2026-11-28",
+  "full_name": "RMvdesi/obsidian-prism",
+  "id": 1460834967,
+  "language": "JavaScript",
+  "last_seen": "2026-11-28",
+  "topics": [
+    "antigravity",
+    "desktop-customization",
+    "developer-tools",
+    "gplv3",
+    "optical-ui",
+    "spring-animation",
+    "theme",
+    "ui-theme",
+    "webgl2"
+  ]
+}

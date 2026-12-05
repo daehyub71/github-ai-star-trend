@@ -13,6 +13,33 @@
     "status": "ok",
     "type": "도구/라이브러리"
   },
+  "created": "2026-11-10",
+  "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.",
+  "first_seen": "2026-11-28",
   "full_name": "XinaTian/MROffice",
-  "id": 1453006141
+  "id": 1453006141,
+  "language": "TypeScript",
+  "last_seen": "2026-11-28",
+  "topics": [
+    "ai",
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "copilot",
+    "cursor",
+    "document-editor",
+    "docx",
+    "embed",
+    "excel",
+    "mcp",
+    "mcp-server",
+    "microsoft-office-alternative",
+    "office-suite",
+    "pdf-editor",
+    "powerpoint",
+    "pptx",
+    "spreadsheet",
+    "word",
+    "xlsx"
+  ]
 }

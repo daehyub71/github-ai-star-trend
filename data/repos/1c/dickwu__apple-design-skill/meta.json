@@ -1,0 +1,35 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": "agent-skills",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "5ad887d1d5b1f126",
+    "is_ai": true,
+    "reason": "An agent skill packaging Apple HIG guidelines for design reviews in Claude Code, Cursor, Codex and other coding agents.",
+    "secondary": "coding-agent",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-02-27",
+  "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+  "first_seen": "2026-11-28",
+  "full_name": "dickwu/apple-design-skill",
+  "id": 1168827461,
+  "language": "JavaScript",
+  "last_seen": "2026-11-28",
+  "topics": [
+    "apple-hig",
+    "claude-code",
+    "codex",
+    "cursor",
+    "design-system",
+    "electron",
+    "flutter",
+    "liquid-glass",
+    "tauri",
+    "ui-ux"
+  ]
+}

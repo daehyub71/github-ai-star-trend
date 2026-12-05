@@ -1,0 +1,29 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": "mcp-tools",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "24e6f8151e319fd7",
+    "is_ai": true,
+    "reason": "A Rust programmatic video rendering framework pitched for AI agent 'vibe coding', shipping an agent skill for agents to drive it.",
+    "secondary": "multimodal",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2021-11-22",
+  "description": "programmatic video rendering framework that is actually fast",
+  "first_seen": "2026-11-28",
+  "full_name": "dmtrKovalenko/fframes",
+  "id": 430744346,
+  "language": "Rust",
+  "last_seen": "2026-11-28",
+  "topics": [
+    "agentic-ai",
+    "motion-graphics",
+    "remotion",
+    "video"
+  ]
+}

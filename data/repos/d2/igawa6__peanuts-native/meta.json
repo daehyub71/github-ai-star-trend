@@ -1,0 +1,18 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "716e11135de22421",
+    "is_ai": false,
+    "reason": "A static recompilation tool for running Switch games natively on Android, with no AI features advertised.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "full_name": "igawa6/peanuts-native",
+  "id": 1455347876
+}

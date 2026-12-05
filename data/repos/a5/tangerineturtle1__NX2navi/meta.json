@@ -1,0 +1,18 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "8daf139b50e92fd4",
+    "is_ai": false,
+    "reason": "A static recompilation of a Zelda game into a native Windows app; DLSS upscaling is a graphics feature, not an AI project focus.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "full_name": "tangerineturtle1/NX2navi",
+  "id": 1449231124
+}

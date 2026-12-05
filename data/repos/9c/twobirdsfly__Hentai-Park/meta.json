@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "3d92ad5cc2829bf0",
+    "is_ai": false,
+    "reason": "An adult content aggregator client whose main purpose is content browsing; its AI chat (tavern) and translation features are minor extras rather than the advertised focus.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-10-11",
+  "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+  "first_seen": "2026-11-28",
+  "full_name": "twobirdsfly/Hentai-Park",
+  "id": 1413906275,
+  "language": "Dart",
+  "last_seen": "2026-11-28",
+  "topics": []
+}

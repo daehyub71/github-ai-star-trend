@@ -13,6 +13,12 @@
     "status": "ok",
     "type": "도구/라이브러리"
   },
+  "created": "2026-11-16",
+  "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+  "first_seen": "2026-11-28",
   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
-  "id": 1460469810
+  "id": 1460469810,
+  "language": "C++",
+  "last_seen": "2026-11-28",
+  "topics": []
 }

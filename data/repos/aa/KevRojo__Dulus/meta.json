@@ -1,0 +1,32 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": "ai-apps",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "2aaab0638a5a60a0",
+    "is_ai": true,
+    "reason": "Dulus is an end-user agentic AI assistant app across desktop, CLI, web and Telegram with multi-agent features and coding capabilities.",
+    "secondary": "coding-agent",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-05-05",
+  "description": "Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Round Tables, and cache-optimized inference. Available across Desktop GUI, Web, CLI, and Telegram. Access a catalog of 2,000+ MCP servers and 100K+ skills, connect 100+ providers through LiteLLM, or run Dulus hosted models: ~40. Work ",
+  "first_seen": "2026-11-28",
+  "full_name": "KevRojo/Dulus",
+  "id": 1229492049,
+  "language": "Python",
+  "last_seen": "2026-11-28",
+  "topics": [
+    "agent",
+    "ai",
+    "assistant",
+    "claude",
+    "cli",
+    "dulus",
+    "openai"
+  ]
+}

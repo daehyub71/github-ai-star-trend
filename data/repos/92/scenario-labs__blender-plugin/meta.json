@@ -1,0 +1,18 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": "multimodal",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "79c62a151244e002",
+    "is_ai": true,
+    "reason": "Blender extension for AI image, video, 3D and material generation that also ships a local MCP server for agents.",
+    "secondary": "mcp-tools",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "full_name": "scenario-labs/blender-plugin",
+  "id": 1351289337
+}

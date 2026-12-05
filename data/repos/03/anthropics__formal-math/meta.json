@@ -1,0 +1,18 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "ce9c6e786cba0d1d",
+    "is_ai": false,
+    "reason": "This repository is a collection of Lean 4 formal math proofs, and although some were authored by Claude, it is not an AI tool, model or dataset.",
+    "secondary": null,
+    "status": "ok",
+    "type": "기타"
+  },
+  "full_name": "anthropics/formal-math",
+  "id": 1326008263
+}

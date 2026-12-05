@@ -1,0 +1,31 @@
+{
+  "classify": {
+    "at": "2026-12-06",
+    "attempts": 1,
+    "category": "agent-skills",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "173b5c91f2b13aae",
+    "is_ai": true,
+    "reason": "An agent skill for coding agents like Claude Code, Codex and Cursor that turns prompts into formally verified code.",
+    "secondary": "coding-agent",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-23",
+  "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+  "first_seen": "2026-11-28",
+  "full_name": "DeadInternetStudios/100x-engineer-skill",
+  "id": 1468649172,
+  "language": "JavaScript",
+  "last_seen": "2026-11-28",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "formal-verification"
+  ]
+}
