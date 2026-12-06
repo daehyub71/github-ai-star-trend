@@ -39,7 +39,8 @@ from startrend.core import week as wk
 PROMPT_FILE = Path(__file__).resolve().parents[1] / "prompts" / "blog.md"
 MODEL = "claude-opus-5-5"
 EFFORT = "medium"
-MAX_TOKENS = 32_000          # 사고 + JSON — 16,000 은 실측에서 모자랐다(MEASURE §27). 스트리밍으로 받는다
+# 사고 + JSON — 16,000 은 실측에서 모자랐다(MEASURE §27). 32,000 도 2026-11-28 주에 max_tokens 로 잘렸다
+MAX_TOKENS = 48_000          # 스트리밍으로 받는다
 TYPICAL_OUTPUT = 8_000       # dry-run 하한 가정 — 첫 실행으로 실측
 
 SERIES = "깃허브 AI 트렌드 주간 동향"        # 2026-10-26 사용자 결정 (FR-16.8)
