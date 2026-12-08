@@ -5,7 +5,7 @@
 > GitHub 의 주간 스타 변화로 **AI 트렌드 브리핑**과 **근거가 붙은 저장소 카드**를 만듭니다.
 > Claude Code 와 함께 만들고 있는 개인 프로젝트이고, 아직 진행 중입니다. 설계 문서(`docs/`)는 한국어입니다.
 
-**사이트: <https://github-ai-star-trend.50vibelog.workers.dev>** — 주간 랭킹 · 저장소 카드 · 주간 브리핑.
+**사이트: <https://github-ai-star-trend.vercel.app>** — 주간 랭킹 · 저장소 카드 · 주간 브리핑.
 카드와 브리핑은 AI 가 쓴 요약으로 사람이 검토하지 않았습니다. 주장마다 출처 링크가 있고, 숫자는 GitHub API 값입니다.
 
 ## 왜 만들었나

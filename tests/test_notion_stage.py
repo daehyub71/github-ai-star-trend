@@ -120,7 +120,7 @@ def test_notion_publish_creates_card_pages_then_week_page_with_links(ready):
     week = mock.pages[idx["weeks"][W]["page_id"]]
     assert week.properties["랭킹 진입 수"] == {"number": 3}
     assert week.properties["헤드라인"]["rich_text"][0]["text"]["content"] == "헤드라인 한 줄이다."
-    assert week.properties["사이트"] == {"url": f"https://github-ai-star-trend.50vibelog.workers.dev/week/{W}"}
+    assert week.properties["사이트"] == {"url": f"https://github-ai-star-trend.vercel.app/week/{W}"}
     assert idx["cards"]["1"]["url"] in week.markdown and idx["cards"]["2"]["url"] in week.markdown
     assert "지금 뜨는 저장소" in week.markdown and "[o/a](https://github.com/o/a)" in week.markdown
     assert "AI 작성" in week.markdown and "## 시사점" in week.markdown
