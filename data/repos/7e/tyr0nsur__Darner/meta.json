@@ -1,0 +1,18 @@
+{
+  "classify": {
+    "at": "2026-12-13",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "19d9a7d45482535a",
+    "is_ai": false,
+    "reason": "An Xbox Series game emulator for Windows; DLSS support is incidental and not AI-focused.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "full_name": "tyr0nsur/Darner",
+  "id": 1471008947
+}

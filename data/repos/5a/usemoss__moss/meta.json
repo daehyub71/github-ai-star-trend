@@ -1,0 +1,32 @@
+{
+  "classify": {
+    "at": "2026-12-13",
+    "attempts": 1,
+    "category": "inference",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "e17cbcb383396712",
+    "is_ai": true,
+    "reason": "Low-latency LLM inference service and SDKs with built-in retrieval and an OpenAI-compatible API.",
+    "secondary": "rag",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2025-10-04",
+  "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+  "first_seen": "2026-12-05",
+  "full_name": "usemoss/moss",
+  "id": 1069927724,
+  "language": "Python",
+  "last_seen": "2026-12-05",
+  "topics": [
+    "ai-agents",
+    "ai-infra",
+    "inference",
+    "llm",
+    "openai-compatible",
+    "real-time",
+    "voice-ai"
+  ]
+}

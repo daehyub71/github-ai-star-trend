@@ -1,0 +1,111 @@
+{
+  "ALL": {
+    "entrants": 51,
+    "gain": 546782,
+    "repos": 1110
+  },
+  "ai_tab": true,
+  "categories": {
+    "agent-framework": {
+      "entrants": 5,
+      "gain": 34441,
+      "repos": 71
+    },
+    "agent-skills": {
+      "entrants": 10,
+      "gain": 156676,
+      "repos": 269
+    },
+    "ai-apps": {
+      "entrants": 5,
+      "gain": 59591,
+      "repos": 155
+    },
+    "coding-agent": {
+      "entrants": 10,
+      "gain": 79667,
+      "repos": 109
+    },
+    "computer-use": {
+      "entrants": 0,
+      "gain": 9618,
+      "repos": 30
+    },
+    "doc-parsing": {
+      "entrants": 2,
+      "gain": 5299,
+      "repos": 14
+    },
+    "inference": {
+      "entrants": 5,
+      "gain": 25360,
+      "repos": 35
+    },
+    "llmops": {
+      "entrants": 0,
+      "gain": 14165,
+      "repos": 33
+    },
+    "local-llm": {
+      "entrants": 3,
+      "gain": 21799,
+      "repos": 17
+    },
+    "mcp-tools": {
+      "entrants": 6,
+      "gain": 76313,
+      "repos": 166
+    },
+    "models": {
+      "entrants": 0,
+      "gain": 2474,
+      "repos": 22
+    },
+    "multimodal": {
+      "entrants": 2,
+      "gain": 31689,
+      "repos": 90
+    },
+    "other-ai": {
+      "entrants": 1,
+      "gain": 9084,
+      "repos": 44
+    },
+    "rag": {
+      "entrants": 0,
+      "gain": 6031,
+      "repos": 18
+    },
+    "training": {
+      "entrants": 1,
+      "gain": 4699,
+      "repos": 17
+    },
+    "vectordb-memory": {
+      "entrants": 1,
+      "gain": 9876,
+      "repos": 20
+    }
+  },
+  "coverage": 0.5080275332960386,
+  "non_ai": {
+    "gain": 184262,
+    "repos": 402
+  },
+  "notes": {
+    "category": "주 카테고리만(보조 제외)",
+    "rows": "주간 파일(증가 ≥ 10)의 행",
+    "scope": "판정은 랭킹 후보만(결정 30) — 합계는 판정된 AI 저장소만. coverage 는 판정이 끝난 저장소가 그 주 증가에서 차지하는 비율"
+  },
+  "taxonomy_version": 2,
+  "total_gain": 1438985,
+  "unclassified": {
+    "gain": 707941,
+    "repos": 10989
+  },
+  "unmapped": {
+    "gain": 0,
+    "repos": 0
+  },
+  "week": "2026-12-05"
+}

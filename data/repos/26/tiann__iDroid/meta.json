@@ -1,0 +1,28 @@
+{
+  "classify": {
+    "at": "2026-12-13",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "2ea9406f477de93b",
+    "is_ai": false,
+    "reason": "iDroid is an Android app that runs unmodified iOS natively through a syscall-translating kernel shim, with no AI features or agent interface.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-09",
+  "description": "Open an app. You're in iOS.",
+  "first_seen": "2026-12-05",
+  "full_name": "tiann/iDroid",
+  "id": 1489890511,
+  "language": "C++",
+  "last_seen": "2026-12-05",
+  "topics": [
+    "android",
+    "ios",
+    "virtual-machine"
+  ]
+}

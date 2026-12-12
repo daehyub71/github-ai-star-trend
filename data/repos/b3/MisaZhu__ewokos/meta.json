@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-13",
+    "attempts": 1,
+    "category": "inference",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "9ba2fdf979a5c233",
+    "is_ai": true,
+    "reason": "A microkernel OS marketed for edge AI, featuring compute APIs and on-device quantized LLM inference on supported boards.",
+    "secondary": "local-llm",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2018-02-18",
+  "description": "A microkernel os for edge computing and AI, well ported on many platforms",
+  "first_seen": "2026-12-05",
+  "full_name": "MisaZhu/ewokos",
+  "id": 121953972,
+  "language": "C",
+  "last_seen": "2026-12-05",
+  "topics": []
+}

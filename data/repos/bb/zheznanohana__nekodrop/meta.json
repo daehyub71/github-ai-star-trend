@@ -1,0 +1,32 @@
+{
+  "classify": {
+    "at": "2026-12-13",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "6ce055c82dac905e",
+    "is_ai": false,
+    "reason": "A Windows AirDrop and file-sharing tool using built-in Wi-Fi cards, with no AI features.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-17",
+  "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
+  "first_seen": "2026-12-05",
+  "full_name": "zheznanohana/nekodrop",
+  "id": 1460716130,
+  "language": "C#",
+  "last_seen": "2026-12-05",
+  "topics": [
+    "airdrop",
+    "awdl",
+    "cpp20",
+    "csharp",
+    "iwlwifi",
+    "wifi",
+    "windows"
+  ]
+}

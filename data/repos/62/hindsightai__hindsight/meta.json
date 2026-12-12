@@ -1,14 +1,17 @@
 {
+  "aliases": [
+    "vectorize-io/hindsight"
+  ],
   "classify": {
-    "at": "2026-10-28",
+    "at": "2026-12-13",
     "attempts": 1,
     "category": "vectordb-memory",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "0d3c90f8dddf2a57",
+    "input_hash": "4a33c0f61fff5966",
     "is_ai": true,
-    "reason": "Hindsight is an agent long-term memory system with server, clients, and MCP integration.",
+    "reason": "Hindsight is an agent long-term memory system with server, clients and MCP server integration.",
     "secondary": "mcp-tools",
     "status": "ok",
     "type": "도구/라이브러리"
@@ -16,10 +19,10 @@
   "created": "2025-10-30",
   "description": "Hindsight: Agent Memory That Learns",
   "first_seen": "2026-09-20",
-  "full_name": "vectorize-io/hindsight",
+  "full_name": "hindsightai/hindsight",
   "id": 1086419061,
   "language": "Python",
-  "last_seen": "2026-09-27",
+  "last_seen": "2026-12-05",
   "topics": [
     "agentic-ai",
     "agents",

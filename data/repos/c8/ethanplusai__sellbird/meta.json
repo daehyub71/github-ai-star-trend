@@ -22,7 +22,7 @@
   "full_name": "ethanplusai/sellbird",
   "id": 1179388779,
   "language": "Python",
-  "last_seen": "2026-11-01",
+  "last_seen": "2026-12-05",
   "topics": [
     "ai-agent",
     "autonomous-agent",
@@ -31,11 +31,14 @@
     "codex",
     "cold-email",
     "email-verification",
+    "grok",
+    "grok-bot",
     "harvey",
     "lead-generation",
     "outreach",
     "prospecting",
     "python",
+    "sales-agent",
     "sales-automation",
     "sellbird"
   ]

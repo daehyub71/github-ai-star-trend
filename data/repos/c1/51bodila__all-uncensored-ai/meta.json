@@ -1,0 +1,38 @@
+{
+  "classify": {
+    "at": "2026-12-13",
+    "attempts": 1,
+    "category": "local-llm",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "5da34a267c286647",
+    "is_ai": true,
+    "reason": "CLI that picks, installs and tunes uncensored local models in Ollama based on device hardware.",
+    "secondary": "llmops",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-10",
+  "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+  "first_seen": "2026-12-05",
+  "full_name": "51bodila/all-uncensored-ai",
+  "id": 1491559010,
+  "language": "Python",
+  "last_seen": "2026-12-05",
+  "topics": [
+    "abliterated",
+    "cli",
+    "gguf",
+    "llm",
+    "local-ai",
+    "local-llm",
+    "offline-ai",
+    "ollama",
+    "privacy",
+    "python",
+    "self-hosted",
+    "uncensored",
+    "uncensored-ai"
+  ]
+}

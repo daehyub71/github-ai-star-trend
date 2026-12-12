@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-13",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "070558432e8717af",
+    "is_ai": false,
+    "reason": "A compatibility layer for running an Xbox Series game on Windows, with no AI focus.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-05",
+  "description": "LarpCity main repository.",
+  "first_seen": "2026-12-05",
+  "full_name": "larpcity/larp",
+  "id": 1484590534,
+  "language": "HLSL",
+  "last_seen": "2026-12-05",
+  "topics": []
+}

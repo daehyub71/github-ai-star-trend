@@ -1,0 +1,18 @@
+{
+  "classify": {
+    "at": "2026-12-13",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "4b90aca5a889cbdb",
+    "is_ai": false,
+    "reason": "A Windows game launcher for Xbox GDK compatibility layers; the passing mention of an AI membership is not its focus.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "full_name": "isaac-btw/AmericasLauncher",
+  "id": 1471654666
+}

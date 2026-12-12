@@ -1,0 +1,43 @@
+{
+  "classify": {
+    "at": "2026-12-13",
+    "attempts": 1,
+    "category": "mcp-tools",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "5ac3851d921bc987",
+    "is_ai": true,
+    "reason": "A visual workflow plugin and MCP server for coding-agent hosts that builds jailbreak prompts for LLM red-teaming, so it is an agent-loaded tool with an evaluation and red-teaming focus.",
+    "secondary": "llmops",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-01",
+  "description": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
+  "first_seen": "2026-12-05",
+  "full_name": "Minglink/dsh-jailbreak-workflow",
+  "id": 1441494479,
+  "language": "TypeScript",
+  "last_seen": "2026-12-05",
+  "topics": [
+    "ai-agents",
+    "ai-safety",
+    "arxiv-research",
+    "deepseek",
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh-workflow-lite",
+    "llm-evaluation",
+    "llm-security",
+    "mcp-security",
+    "open-source",
+    "openorigin",
+    "prompt-engineering",
+    "react-flow",
+    "red-teaming",
+    "soft-orchestration",
+    "typescript",
+    "visual-workflow"
+  ]
+}

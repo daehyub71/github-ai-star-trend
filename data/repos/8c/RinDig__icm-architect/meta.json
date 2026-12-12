@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-13",
+    "attempts": 1,
+    "category": "agent-skills",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "fa26cceb58352c47",
+    "is_ai": true,
+    "reason": "An Agent Skills-format SKILL.md package that guides agents to design folder-based ICM agent workspaces.",
+    "secondary": "agent-framework",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-07-18",
+  "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+  "first_seen": "2026-12-05",
+  "full_name": "RinDig/icm-architect",
+  "id": 1304957651,
+  "language": "Python",
+  "last_seen": "2026-12-05",
+  "topics": []
+}

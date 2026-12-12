@@ -1,0 +1,35 @@
+{
+  "classify": {
+    "at": "2026-12-13",
+    "attempts": 1,
+    "category": "agent-framework",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "f9d3651c2bc57660",
+    "is_ai": true,
+    "reason": "OpenUI is a generative UI framework letting developers render LLM-streamed structured UI in agent and chat apps.",
+    "secondary": "ai-apps",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2024-12-02",
+  "description": "The Open Standard for Generative UI",
+  "first_seen": "2026-12-05",
+  "full_name": "thesysdev/openui",
+  "id": 897268988,
+  "language": "TypeScript",
+  "last_seen": "2026-12-05",
+  "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript",
+    "langchain",
+    "llm",
+    "mastra",
+    "react"
+  ]
+}
