@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-12-06",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": "mcp-tools",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "a7f923036c9bf61d",
+    "input_hash": "c74049816a006b4f",
     "is_ai": true,
-    "reason": "A local MCP server plugin for the Google Antigravity coding agent that batches tool calls to cut LLM turns and token usage.",
+    "reason": "An MCP server plugin that accelerates the Google Antigravity coding agent by reducing turns and tokens.",
     "secondary": "coding-agent",
     "status": "ok",
     "type": "도구/라이브러리"
@@ -19,7 +19,7 @@
   "full_name": "INK-Q/agy-fast",
   "id": 1463683138,
   "language": "TypeScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": [
     "ai-agent",
     "ai-coding",

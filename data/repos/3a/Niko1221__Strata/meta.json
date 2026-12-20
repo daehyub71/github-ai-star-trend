@@ -1,24 +1,24 @@
 {
   "classify": {
-    "at": "2026-10-28",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": "local-llm",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "eef78d34c9a91783",
+    "input_hash": "04e531efb14b8175",
     "is_ai": true,
-    "reason": "A one-click desktop app and inference engine for running LLMs locally on consumer hardware, exposing OpenAI/Anthropic-compatible APIs.",
+    "reason": "One-click desktop app and inference engine for running large AI models locally on consumer hardware.",
     "secondary": "inference",
     "status": "ok",
     "type": "도구/라이브러리"
   },
   "created": "2026-09-24",
-  "description": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
+  "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
   "first_seen": "2026-09-27",
   "full_name": "Niko1221/Strata",
   "id": 1385946301,
   "language": "C++",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": []
 }

@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-12-06",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": null,
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "3d92ad5cc2829bf0",
+    "input_hash": "9fc3e5ec38a11c85",
     "is_ai": false,
-    "reason": "An adult content aggregator client whose main purpose is content browsing; its AI chat (tavern) and translation features are minor extras rather than the advertised focus.",
+    "reason": "An adult content aggregator client whose AI chat ('tavern') feature is minor and not advertised in its description.",
     "secondary": null,
     "status": "ok",
     "type": "도구/라이브러리"
@@ -18,7 +18,7 @@
   "first_seen": "2026-11-28",
   "full_name": "twobirdsfly/Hentai-Park",
   "id": 1413906275,
-  "language": "Dart",
-  "last_seen": "2026-12-05",
+  "language": "TypeScript",
+  "last_seen": "2026-12-12",
   "topics": []
 }

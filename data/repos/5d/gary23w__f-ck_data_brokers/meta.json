@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-12-06",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": "mcp-tools",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "960ae350e0819248",
+    "input_hash": "7e8045087377e1ed",
     "is_ai": true,
-    "reason": "A privacy opt-out CLI that advertises an MCP server interface so AI agents can operate it.",
+    "reason": "A privacy CLI that sends data broker opt-out requests and exposes an MCP server for AI agents, per its topics.",
     "secondary": null,
     "status": "ok",
     "type": "도구/라이브러리"
@@ -19,7 +19,7 @@
   "full_name": "gary23w/f-ck_data_brokers",
   "id": 1473500322,
   "language": "Python",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": [
     "ccpa",
     "cli",

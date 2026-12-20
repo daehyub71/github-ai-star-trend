@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-10-28",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": null,
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "386428c4f8cd8975",
+    "input_hash": "7c9b6c5e911a9caf",
     "is_ai": false,
-    "reason": "freeCodeCamp is a general coding education platform and curriculum where machine learning is only one part of the material.",
+    "reason": "General programming education platform and curriculum where machine learning is only a minor part.",
     "secondary": null,
     "status": "ok",
     "type": "교육자료"
@@ -19,7 +19,7 @@
   "full_name": "freeCodeCamp/freeCodeCamp",
   "id": 28457823,
   "language": "TypeScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": [
     "careers",
     "certification",

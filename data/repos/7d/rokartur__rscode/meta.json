@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "704bfed2f6c4411d",
+    "is_ai": false,
+    "reason": "A Rust port of the VS Code editor with no advertised AI features.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-25",
+  "description": "Visual Studio Code, rebuilt in Rust",
+  "first_seen": "2026-12-12",
+  "full_name": "rokartur/rscode",
+  "id": 1471593203,
+  "language": "Rust",
+  "last_seen": "2026-12-12",
+  "topics": []
+}

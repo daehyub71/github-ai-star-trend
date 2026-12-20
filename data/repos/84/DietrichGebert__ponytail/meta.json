@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-11-22",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": "agent-skills",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "2bd01d824f275d07",
+    "input_hash": "3a474e4458d19cd8",
     "is_ai": true,
-    "reason": "A skill/prompt plugin that shapes coding agents like Claude Code to write minimal code.",
+    "reason": "A skill/prompt plugin for coding agents like Claude Code and Cursor that makes them write minimal code.",
     "secondary": "coding-agent",
     "status": "ok",
     "type": "도구/라이브러리"
@@ -19,7 +19,7 @@
   "full_name": "DietrichGebert/ponytail",
   "id": 1266797999,
   "language": "JavaScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": [
     "agent-skills",
     "ai-agents",

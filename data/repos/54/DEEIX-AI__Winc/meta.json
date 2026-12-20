@@ -1,0 +1,18 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "9e87655f38a65744",
+    "is_ai": false,
+    "reason": "A fast Rust desktop code editor with no advertised AI features in the description or visible README.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "full_name": "DEEIX-AI/Winc",
+  "id": 1445237330
+}

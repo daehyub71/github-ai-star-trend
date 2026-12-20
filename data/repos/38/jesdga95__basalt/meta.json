@@ -19,6 +19,13 @@
   "full_name": "jesdga95/basalt",
   "id": 1407972121,
   "language": "C++",
-  "last_seen": "2026-12-05",
-  "topics": []
+  "last_seen": "2026-12-12",
+  "topics": [
+    "blackwell",
+    "cuda",
+    "llm-inference",
+    "local-llm",
+    "moe",
+    "nvidia"
+  ]
 }

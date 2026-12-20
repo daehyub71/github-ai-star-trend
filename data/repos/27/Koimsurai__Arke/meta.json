@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-12-06",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": null,
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "dc156c98f0e1282d",
+    "input_hash": "ad4b429cecbd4382",
     "is_ai": false,
-    "reason": "A Rust GPU-rendered Windows file explorer with no advertised AI features.",
+    "reason": "A Windows file explorer written in Rust with no advertised AI features.",
     "secondary": null,
     "status": "ok",
     "type": "도구/라이브러리"
@@ -19,7 +19,7 @@
   "full_name": "Koimsurai/Arke",
   "id": 1450525814,
   "language": "Rust",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": [
     "file-explorer",
     "file-manager",

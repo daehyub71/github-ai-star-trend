@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-11-16",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": "coding-agent",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "8ddf41f76e407208",
+    "input_hash": "1eaaed0aa37ddc77",
     "is_ai": true,
-    "reason": "Mobile app for running the DeepSeek Harness coding agent on a phone and remotely controlling it on a PC.",
+    "reason": "A mobile/desktop client app for running and remotely controlling DeepSeek Harness and other coding agents.",
     "secondary": "ai-apps",
     "status": "ok",
     "type": "도구/라이브러리"
@@ -19,7 +19,7 @@
   "full_name": "ccch1mneyyy/dsh-Go",
   "id": 1432967563,
   "language": "Dart",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": [
     "ai-agent",
     "android",

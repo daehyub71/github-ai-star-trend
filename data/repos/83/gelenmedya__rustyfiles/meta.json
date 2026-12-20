@@ -1,18 +1,45 @@
 {
   "classify": {
-    "at": "2026-12-13",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": null,
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "0b13edcdfe28823b",
+    "input_hash": "d4f520e39b09874f",
     "is_ai": false,
     "reason": "A Rust desktop file manager with no advertised AI features or agent interface.",
     "secondary": null,
     "status": "ok",
     "type": "도구/라이브러리"
   },
+  "created": "2026-11-07",
+  "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+  "first_seen": "2026-12-12",
   "full_name": "gelenmedya/rustyfiles",
-  "id": 1449695486
+  "id": 1449695486,
+  "language": "Rust",
+  "last_seen": "2026-12-12",
+  "topics": [
+    "archive-manager",
+    "desktop-app",
+    "dual-pane",
+    "explorer-alternative",
+    "file-browser",
+    "file-explorer",
+    "file-manager",
+    "fluent-design",
+    "gpu-accelerated",
+    "gpui",
+    "macos",
+    "mica",
+    "productivity",
+    "quick-look",
+    "rust",
+    "rust-gui",
+    "tabs",
+    "windows",
+    "windows-11",
+    "windows-explorer"
+  ]
 }

@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-11-29",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": null,
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "743f213b7f03a87f",
+    "input_hash": "50c506559cb65169",
     "is_ai": false,
-    "reason": "A static site and scraper tracking GTA VI PC port efforts, with no AI features advertised.",
+    "reason": "A static tracker site with a scraping scout for GTA VI PC port efforts, with no AI features advertised.",
     "secondary": null,
     "status": "ok",
     "type": "도구/라이브러리"
@@ -19,6 +19,6 @@
   "full_name": "4lwayz/portwatch-vi",
   "id": 1467035512,
   "language": "JavaScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": []
 }

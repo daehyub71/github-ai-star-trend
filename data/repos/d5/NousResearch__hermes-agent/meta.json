@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-10-28",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": "ai-apps",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "4aa1bc5ecca84390",
+    "input_hash": "8bd42354cdd1901b",
     "is_ai": true,
-    "reason": "Hermes Agent is a self-improving personal AI agent app with memory, skills, and messaging-platform integrations that users run directly.",
+    "reason": "Hermes Agent is an end-user self-improving personal AI agent app with memory, skills, and multi-platform messaging gateways.",
     "secondary": "agent-framework",
     "status": "ok",
     "type": "도구/라이브러리"
@@ -19,7 +19,7 @@
   "full_name": "NousResearch/hermes-agent",
   "id": 1024554267,
   "language": "Python",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": [
     "ai",
     "ai-agent",

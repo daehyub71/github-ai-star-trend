@@ -1,0 +1,34 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": "multimodal",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "e29576ec5448b1dd",
+    "is_ai": true,
+    "reason": "Open-weight text-to-music generation model with local inference app across MLX, PyTorch/vLLM and C++.",
+    "secondary": "local-llm",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-11",
+  "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+  "first_seen": "2026-12-12",
+  "full_name": "ACE-Music/ACE-Music-V1-Flash",
+  "id": 1492178819,
+  "language": "Python",
+  "last_seen": "2026-12-12",
+  "topics": [
+    "llama-cpp",
+    "local-ai",
+    "looped-transformer",
+    "mlx",
+    "music-generation",
+    "song-generation",
+    "text-to-audio",
+    "text-to-music",
+    "vllm"
+  ]
+}

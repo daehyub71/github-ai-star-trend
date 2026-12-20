@@ -1,0 +1,18 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "d106de2bb10ac210",
+    "is_ai": false,
+    "reason": "A browser-based Android emulator running a Linux kernel compiled to WebAssembly, with no AI features.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "full_name": "Aditya1404Sal/wasmdroid",
+  "id": 1485453993
+}

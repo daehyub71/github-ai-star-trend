@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-12-13",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": "multimodal",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "7cd81f6de8d698e4",
+    "input_hash": "e0b020abf66d7da7",
     "is_ai": true,
-    "reason": "Releases a multimodal model with weights that converts images into editable SVG, plus inference code.",
+    "reason": "Baidu releases a multimodal MoE model with weights that converts images into editable SVG code.",
     "secondary": "models",
     "status": "ok",
     "type": "모델/데이터"
@@ -19,6 +19,6 @@
   "full_name": "baidu/Unlimited-SVG",
   "id": 1471167766,
   "language": "Python",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": []
 }

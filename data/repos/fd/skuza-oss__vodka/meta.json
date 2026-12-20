@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "a161d9055cdd8dfc",
+    "is_ai": false,
+    "reason": "An Xbox Series game compatibility layer and launcher for Windows with no AI focus beyond optional DLSS/FSR upscaling.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-06",
+  "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+  "first_seen": "2026-12-12",
+  "full_name": "skuza-oss/vodka",
+  "id": 1486230957,
+  "language": "HLSL",
+  "last_seen": "2026-12-12",
+  "topics": []
+}

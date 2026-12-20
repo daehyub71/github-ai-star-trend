@@ -1,0 +1,38 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "eb443117f3685958",
+    "is_ai": false,
+    "reason": "A remote desktop host over Tailscale; the SKILL.md only covers agent-driven installation, and the project offers no AI features or agent interface.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-02",
+  "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+  "first_seen": "2026-12-12",
+  "full_name": "LewisOrton/tailremote",
+  "id": 1480643791,
+  "language": "C",
+  "last_seen": "2026-12-12",
+  "topics": [
+    "hevc",
+    "hyprland",
+    "linux",
+    "low-latency",
+    "macos",
+    "omarchy",
+    "remote-desktop",
+    "screen-sharing",
+    "self-hosted",
+    "tailscale",
+    "virtual-display",
+    "webrtc",
+    "windows"
+  ]
+}

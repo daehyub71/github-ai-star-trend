@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": "multimodal",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "de4e456ccea46380",
+    "is_ai": true,
+    "reason": "A sign language video recognition and translation system that combines a ResNet/BiLSTM/CTC model with LLM translation and TTS, which places it in multimodal recognition.",
+    "secondary": "ai-apps",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-03",
+  "description": "This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.",
+  "first_seen": "2026-12-12",
+  "full_name": "chaonengluo1999-prog/mmrt",
+  "id": 1444126358,
+  "language": "Python",
+  "last_seen": "2026-12-12",
+  "topics": []
+}

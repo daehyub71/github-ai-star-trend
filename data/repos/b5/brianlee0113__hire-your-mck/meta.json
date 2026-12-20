@@ -1,0 +1,35 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": "agent-skills",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "a011fd0bd5af8dfd",
+    "is_ai": true,
+    "reason": "A Claude skill/plugin that generates McKinsey-style PowerPoint decks with sourced data.",
+    "secondary": "ai-apps",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-06",
+  "description": "Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source for every number — built by an ex-McKinsey consultant. Not affiliated with McKinsey & Company.",
+  "first_seen": "2026-12-12",
+  "full_name": "brianlee0113/hire-your-mck",
+  "id": 1448751736,
+  "language": "Python",
+  "last_seen": "2026-12-12",
+  "topics": [
+    "agent-skills",
+    "claude",
+    "claude-code-plugin",
+    "claude-skills",
+    "consulting",
+    "mckinsey-style",
+    "powerpoint",
+    "pptx",
+    "presentation",
+    "storytelling"
+  ]
+}

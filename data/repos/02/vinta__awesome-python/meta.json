@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-11-22",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": null,
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "4726e96599897b14",
+    "input_hash": "39cb819002c8d0c1",
     "is_ai": false,
-    "reason": "A general Python curated list where AI is only one of many sections, so it is not primarily about AI.",
+    "reason": "A general curated list of Python libraries where AI is only one section among many topics.",
     "secondary": null,
     "status": "ok",
     "type": "큐레이션 목록"
@@ -19,7 +19,7 @@
   "full_name": "vinta/awesome-python",
   "id": 21289110,
   "language": "Python",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": [
     "awesome",
     "awesome-list",

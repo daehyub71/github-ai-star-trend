@@ -1,0 +1,27 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": "agent-skills",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "16685b4268ecca9b",
+    "is_ai": true,
+    "reason": "A quant trading course and toolkit centered on using Claude, with 100 Claude prompts, skills and workflows for trading.",
+    "secondary": "other-ai",
+    "status": "ok",
+    "type": "교육자료"
+  },
+  "created": "2026-12-08",
+  "description": "Curated list of awesome Claude trading resources.",
+  "first_seen": "2026-12-12",
+  "full_name": "RitOnchain/awesome-claude-trading",
+  "id": 1488329923,
+  "language": "Python",
+  "last_seen": "2026-12-12",
+  "topics": [
+    "algorithmic-trading",
+    "claude"
+  ]
+}

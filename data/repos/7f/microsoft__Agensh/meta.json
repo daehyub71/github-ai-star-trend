@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": "agent-framework",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "544ff02750a07ff5",
+    "is_ai": true,
+    "reason": "A decentralized multi-agent harness that coordinates many coding agents (Codex, Claude Code) at scale.",
+    "secondary": "coding-agent",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-08-27",
+  "description": "Multiagent Intelligence at Scale",
+  "first_seen": "2026-12-12",
+  "full_name": "microsoft/Agensh",
+  "id": 1348005664,
+  "language": "Python",
+  "last_seen": "2026-12-12",
+  "topics": []
+}

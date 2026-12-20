@@ -1,0 +1,43 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": "ai-apps",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "36a68eab3c2308fd",
+    "is_ai": true,
+    "reason": "Self-hosted customer support desk advertising an AI assistant and agent copilot features, an end-user app with AI added.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2024-05-12",
+  "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+  "first_seen": "2026-12-12",
+  "full_name": "abhinavxd/libredesk",
+  "id": 799527113,
+  "language": "Go",
+  "last_seen": "2026-12-12",
+  "topics": [
+    "ai-agent",
+    "chat-widget",
+    "customer-service",
+    "customer-success",
+    "customer-support",
+    "customer-support-automation",
+    "golang",
+    "helpcenter",
+    "helpdesk",
+    "intercom",
+    "knowledge-base",
+    "livechat",
+    "omnichannel",
+    "self-hosted",
+    "support",
+    "ticketing-system",
+    "vue",
+    "zendesk"
+  ]
+}

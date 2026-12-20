@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-12-06",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": "inference",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "119e60619ff1d4c3",
+    "input_hash": "ebb51c9bda5e2a6f",
     "is_ai": true,
-    "reason": "A bare-metal assembly GPU inference engine and OS that runs a Qwen MoE LLM locally on an RTX 3090.",
+    "reason": "A bare-metal assembly GPU inference engine and AI OS that runs a large MoE LLM locally on an RTX 3090.",
     "secondary": "local-llm",
     "status": "ok",
     "type": "도구/라이브러리"
@@ -19,7 +19,7 @@
   "full_name": "alesha-pro/llm.asm",
   "id": 1471422729,
   "language": "Assembly",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": [
     "assembly",
     "avx2",

@@ -1,0 +1,37 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": "mcp-tools",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "df56e1b45e3d5cab",
+    "is_ai": true,
+    "reason": "A mobile/Apple simulator execution tool pitched to AI coding agents with a built-in MCP server exposing verification and fault-injection tools.",
+    "secondary": "coding-agent",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-08",
+  "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+  "first_seen": "2026-12-12",
+  "full_name": "anshpay/simbox",
+  "id": 1488390077,
+  "language": "Python",
+  "last_seen": "2026-12-12",
+  "topics": [
+    "apple",
+    "devtools",
+    "ios-simulator",
+    "kvm",
+    "linux",
+    "macos",
+    "qemu",
+    "swift",
+    "swiftui",
+    "vulkan",
+    "x86sim",
+    "xcode"
+  ]
+}

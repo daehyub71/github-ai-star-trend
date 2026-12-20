@@ -1,15 +1,15 @@
 {
   "classify": {
-    "at": "2026-12-13",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": "ai-apps",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "84b48cfbbb62e9e8",
+    "input_hash": "630f4499376ce891",
     "is_ai": true,
-    "reason": "An end-user platform that uses AI agents to generate interactive learning games from any topic.",
-    "secondary": "multimodal",
+    "reason": "An end-user tool that uses AI agents to turn learning topics into interactive browser games, with an agent-native game generation workflow.",
+    "secondary": "coding-agent",
     "status": "ok",
     "type": "도구/라이브러리"
   },
@@ -19,7 +19,7 @@
   "full_name": "HKUDS/Game-Anything",
   "id": 1485412935,
   "language": "JavaScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": [
     "agentic-ai",
     "ai-agents",

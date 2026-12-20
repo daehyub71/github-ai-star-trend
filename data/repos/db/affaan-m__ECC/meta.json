@@ -1,15 +1,15 @@
 {
   "classify": {
-    "at": "2026-10-28",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": "agent-skills",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "5b89917a6f805090",
+    "input_hash": "52ad9911e7a5f81e",
     "is_ai": true,
-    "reason": "A harness configuration system that ships skills, instincts, memory, and rules for coding agents such as Claude Code, Codex, and Cursor.",
-    "secondary": "coding-agent",
+    "reason": "A harness configuration system that ships skills, instincts, memory, and security setup for coding agents like Claude Code, Codex, and Cursor.",
+    "secondary": "mcp-tools",
     "status": "ok",
     "type": "도구/라이브러리"
   },
@@ -19,7 +19,7 @@
   "full_name": "affaan-m/ECC",
   "id": 1136590548,
   "language": "JavaScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": [
     "ai-agents",
     "anthropic",

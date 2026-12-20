@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-12-13",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": null,
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "2ea9406f477de93b",
+    "input_hash": "69ac098817e273f6",
     "is_ai": false,
-    "reason": "iDroid is an Android app that runs unmodified iOS natively through a syscall-translating kernel shim, with no AI features or agent interface.",
+    "reason": "An iOS compatibility layer for Android with no AI features.",
     "secondary": null,
     "status": "ok",
     "type": "도구/라이브러리"
@@ -19,10 +19,10 @@
   "full_name": "tiann/iDroid",
   "id": 1489890511,
   "language": "C++",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": [
     "android",
     "ios",
-    "virtual-machine"
+    "ios-on-android"
   ]
 }

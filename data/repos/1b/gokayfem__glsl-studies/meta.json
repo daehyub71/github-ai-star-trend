@@ -1,0 +1,18 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "0aeb3469bc5ee0b4",
+    "is_ai": false,
+    "reason": "A collection of procedural GLSL shader studies for WebGL2 with no AI features advertised.",
+    "secondary": null,
+    "status": "ok",
+    "type": "교육자료"
+  },
+  "full_name": "gokayfem/glsl-studies",
+  "id": 1474216799
+}

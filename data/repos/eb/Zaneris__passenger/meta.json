@@ -1,0 +1,33 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": "mcp-tools",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "c2b261cbace25b26",
+    "is_ai": true,
+    "reason": "A C#/.NET IDE that advertises an MCP interface so AI coding agents can build, debug and profile through it.",
+    "secondary": "coding-agent",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-10-11",
+  "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+  "first_seen": "2026-12-12",
+  "full_name": "Zaneris/passenger",
+  "id": 1414867785,
+  "language": "C#",
+  "last_seen": "2026-12-12",
+  "topics": [
+    "avalonia",
+    "csharp",
+    "debugger",
+    "dotnet",
+    "ide",
+    "mcp",
+    "profiler",
+    "roslyn"
+  ]
+}

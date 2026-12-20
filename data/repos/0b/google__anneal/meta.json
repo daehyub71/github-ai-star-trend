@@ -1,0 +1,18 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "0bb1e214d37362a5",
+    "is_ai": false,
+    "reason": "A formal verification tool for Rust programs in Lean 4, with no AI features advertised.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "full_name": "google/anneal",
+  "id": 1470611610
+}

@@ -1,0 +1,31 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": "agent-skills",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "4138bb583f8c7729",
+    "is_ai": true,
+    "reason": "A motion-design skill and plugin set for coding agents such as Claude Code and Codex that produces launch videos from code.",
+    "secondary": "multimodal",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-09-28",
+  "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+  "first_seen": "2026-12-12",
+  "full_name": "Leonxlnx/cinetic",
+  "id": 1393935935,
+  "language": "TypeScript",
+  "last_seen": "2026-12-12",
+  "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+  ]
+}

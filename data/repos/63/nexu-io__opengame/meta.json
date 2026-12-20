@@ -1,15 +1,15 @@
 {
   "classify": {
-    "at": "2026-12-06",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": "coding-agent",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "bf970e58fbda21c6",
+    "input_hash": "c4aa29bd3e7a5588",
     "is_ai": true,
-    "reason": "An AI game-creation agent that drives local coding agents to build and publish games, with MCP and skill integrations.",
-    "secondary": "mcp-tools",
+    "reason": "An AI game-building agent that turns local coding agents into a game studio, shipping skills, MCP setup, and templates.",
+    "secondary": "agent-skills",
     "status": "ok",
     "type": "도구/라이브러리"
   },
@@ -19,7 +19,7 @@
   "full_name": "nexu-io/opengame",
   "id": 1471624301,
   "language": "TypeScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": [
     "agent-skills",
     "ai-agents",

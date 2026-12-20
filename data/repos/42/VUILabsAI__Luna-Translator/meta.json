@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-12-13",
+    "at": "2026-12-20",
     "attempts": 1,
     "category": "multimodal",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "344e9f718358e3b7",
+    "input_hash": "f5ea4f0db8d66511",
     "is_ai": true,
-    "reason": "Real-time AI speech-to-speech translation app built on realtime speech models, a voice/audio AI product spanning web and mobile.",
+    "reason": "Real-time AI speech-to-speech translation app using realtime voice models across platforms.",
     "secondary": "ai-apps",
     "status": "ok",
     "type": "도구/라이브러리"
@@ -19,7 +19,7 @@
   "full_name": "VUILabsAI/Luna-Translator",
   "id": 1436894722,
   "language": "TypeScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "topics": [
     "ai-translator",
     "audio-translation",

@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-20",
+    "attempts": 1,
+    "category": "computer-use",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "7dc3330daa372fc4",
+    "is_ai": true,
+    "reason": "An Android OS with a system-level on-device agent that operates apps, settings, and hardware across the phone.",
+    "secondary": "ai-apps",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-11-18",
+  "description": "Taku OS: An Android system built for agents.",
+  "first_seen": "2026-12-12",
+  "full_name": "Taku-OS/taku-os",
+  "id": 1462376421,
+  "language": "Java",
+  "last_seen": "2026-12-12",
+  "topics": []
+}
