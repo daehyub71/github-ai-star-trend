@@ -1,0 +1,42 @@
+{
+  "classify": {
+    "at": "2026-12-27",
+    "attempts": 1,
+    "category": "coding-agent",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "ba2c9fe252b586d6",
+    "is_ai": true,
+    "reason": "A desktop workbench GUI for running many AI coding agents like Claude Code and Codex side by side.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-10-20",
+  "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+  "first_seen": "2026-12-19",
+  "full_name": "KettuAI/Kettu",
+  "id": 1427352205,
+  "language": "TypeScript",
+  "last_seen": "2026-12-19",
+  "topics": [
+    "agent-client-protocol",
+    "agentic-coding",
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "desktop-app",
+    "developer-tools",
+    "gemini-cli",
+    "gui",
+    "linux",
+    "macos",
+    "mcp",
+    "opencode",
+    "productivity",
+    "windows"
+  ]
+}

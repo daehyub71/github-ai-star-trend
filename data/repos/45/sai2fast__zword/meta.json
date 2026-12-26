@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-27",
+    "attempts": 1,
+    "category": "mcp-tools",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "b0762d8d4a1305ab",
+    "is_ai": true,
+    "reason": "A Rust decompiler/reverse engineering engine built for AI agents with a native MCP server exposing tools to agents.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-07",
+  "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+  "first_seen": "2026-12-19",
+  "full_name": "sai2fast/zword",
+  "id": 1486665636,
+  "language": "Rust",
+  "last_seen": "2026-12-19",
+  "topics": []
+}

@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-27",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "55e385e482393cf0",
+    "is_ai": false,
+    "reason": "This is a software license text that targets AI labs, not software for building, running, or using AI models or agents.",
+    "secondary": null,
+    "status": "ok",
+    "type": "기타"
+  },
+  "created": "2026-12-19",
+  "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+  "first_seen": "2026-12-19",
+  "full_name": "the-shop/mitnc",
+  "id": 1503277210,
+  "language": null,
+  "last_seen": "2026-12-19",
+  "topics": []
+}

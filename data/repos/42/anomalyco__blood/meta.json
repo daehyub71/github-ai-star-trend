@@ -1,0 +1,30 @@
+{
+  "classify": {
+    "at": "2026-12-27",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "aa9fd3ea02576777",
+    "is_ai": false,
+    "reason": "A general-purpose programming language and compiler; mentioning a coding-agent setup skill doesn't make AI its focus.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-12",
+  "description": "A stupidly fast language for building anything.",
+  "first_seen": "2026-12-19",
+  "full_name": "anomalyco/blood",
+  "id": 1493371032,
+  "language": "C",
+  "last_seen": "2026-12-19",
+  "topics": [
+    "blood",
+    "cli",
+    "compiler",
+    "programming-language",
+    "refinement-types"
+  ]
+}

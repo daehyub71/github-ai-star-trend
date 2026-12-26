@@ -1,0 +1,34 @@
+{
+  "classify": {
+    "at": "2026-12-27",
+    "attempts": 1,
+    "category": "agent-skills",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "aa676e6c0170cef9",
+    "is_ai": true,
+    "reason": "Provides nano-skill and a harness that lets coding agents (Claude Code, Codex) simplify repositories and produce code2video films from written briefs.",
+    "secondary": "multimodal",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-04",
+  "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+  "first_seen": "2026-12-19",
+  "full_name": "NVlabs/nanolize",
+  "id": 1483717271,
+  "language": "Python",
+  "last_seen": "2026-12-19",
+  "topics": [
+    "ai-agents",
+    "claude-code",
+    "code2video",
+    "codex",
+    "coding-agents",
+    "harness-engineering",
+    "llm",
+    "mcp",
+    "token-efficiency"
+  ]
+}

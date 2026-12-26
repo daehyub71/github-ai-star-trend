@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-12-20",
+    "at": "2026-12-27",
     "attempts": 1,
     "category": "multimodal",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "e29576ec5448b1dd",
+    "input_hash": "1f3f9e916fe2ef1f",
     "is_ai": true,
-    "reason": "Open-weight text-to-music generation model with local inference app across MLX, PyTorch/vLLM and C++.",
+    "reason": "A local text-to-music generation model and app with inference code for MLX, vLLM and C++.",
     "secondary": "local-llm",
     "status": "ok",
     "type": "도구/라이브러리"
@@ -19,7 +19,7 @@
   "full_name": "ACE-Music/ACE-Music-V1-Flash",
   "id": 1492178819,
   "language": "Python",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "topics": [
     "llama-cpp",
     "local-ai",

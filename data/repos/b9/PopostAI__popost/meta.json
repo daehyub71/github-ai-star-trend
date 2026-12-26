@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-12-20",
+    "at": "2026-12-27",
     "attempts": 1,
     "category": "multimodal",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "19027084eaf4ea63",
+    "input_hash": "76a9e946ba68c7b7",
     "is_ai": true,
-    "reason": "An AI video and image post remake tool delivered as an agent skill for coding agents, whose main job is AI content generation.",
+    "reason": "An AI video and image post remaking tool distributed as an agent skill for coding agents, focused on AI content generation.",
     "secondary": "agent-skills",
     "status": "ok",
     "type": "도구/라이브러리"
@@ -19,7 +19,7 @@
   "full_name": "PopostAI/popost",
   "id": 1463802251,
   "language": "TypeScript",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "topics": [
     "agent-skills",
     "ai-agents",

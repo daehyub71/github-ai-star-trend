@@ -1,0 +1,29 @@
+{
+  "classify": {
+    "at": "2026-12-27",
+    "attempts": 1,
+    "category": "multimodal",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "1fbb7ed17ba4d2c8",
+    "is_ai": true,
+    "reason": "Parametric 3D human head/body models with a monocular image-to-3D perception stack, a computer vision AI ecosystem.",
+    "secondary": "models",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-03-23",
+  "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+  "first_seen": "2026-12-19",
+  "full_name": "google/GNM",
+  "id": 1189671154,
+  "language": "Python",
+  "last_seen": "2026-12-19",
+  "topics": [
+    "3dmm",
+    "digital-human",
+    "gnm",
+    "parametric-model"
+  ]
+}

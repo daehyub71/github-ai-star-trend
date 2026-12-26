@@ -14,32 +14,27 @@
     "type": "도구/라이브러리"
   },
   "created": "2026-03-10",
-  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+  "description": "Write HTML. Render video. Built for agents.",
   "first_seen": "2026-04-19",
   "full_name": "heygen-com/hyperframes",
   "id": 1177402105,
   "language": "TypeScript",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "topics": [
-    "agent-skills",
     "ai",
     "ai-agents",
-    "ai-video",
-    "ai-video-editor",
     "animation",
     "claude-code",
     "ffmpeg",
+    "framework",
     "gsap",
     "html",
     "html-to-video",
     "mcp",
     "motion-graphics",
     "puppeteer",
-    "remotion-alternative",
     "rendering",
     "typescript",
-    "video-editing",
-    "video-editor",
-    "video-generation"
+    "video-editor"
   ]
 }

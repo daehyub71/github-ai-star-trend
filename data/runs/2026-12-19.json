@@ -1,0 +1,105 @@
+{
+  "runs": [
+    {
+      "cap_usd": 10.0,
+      "llm_calls": 76,
+      "spent_usd": 3.7064,
+      "started": "2026-12-26T22:00:35Z",
+      "status": "failed",
+      "steps": [
+        {
+          "name": "contract",
+          "seconds": 2.5,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "discover",
+          "seconds": 3603.7,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "stars",
+          "seconds": 248.7,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "rank",
+          "seconds": 19.5,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "classify",
+          "seconds": 524.6,
+          "spent_usd": 0.5532,
+          "status": "ok"
+        },
+        {
+          "name": "rank-ai",
+          "seconds": 8.0,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "trends",
+          "seconds": 0.6,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "evidence",
+          "seconds": 444.5,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "analyze",
+          "seconds": 578.5,
+          "spent_usd": 2.3063,
+          "status": "ok"
+        },
+        {
+          "name": "check",
+          "seconds": 0.3,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "brief",
+          "seconds": 15.3,
+          "spent_usd": 0.1156,
+          "status": "ok"
+        },
+        {
+          "name": "export",
+          "seconds": 12.2,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "name": "blog",
+          "seconds": 232.7,
+          "spent_usd": 0.7314,
+          "status": "ok"
+        },
+        {
+          "name": "notion",
+          "seconds": 64.5,
+          "spent_usd": 0.0,
+          "status": "ok"
+        },
+        {
+          "error": "종료 코드 1",
+          "name": "archive",
+          "seconds": 3.3,
+          "spent_usd": 0.0,
+          "status": "failed"
+        }
+      ]
+    }
+  ],
+  "week": "2026-12-19"
+}

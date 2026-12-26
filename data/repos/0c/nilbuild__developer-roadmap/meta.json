@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-12-20",
+    "at": "2026-12-27",
     "attempts": 1,
     "category": null,
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "fced0efd54831d7a",
+    "input_hash": "6a2dff65b94dde6b",
     "is_ai": false,
-    "reason": "General developer career roadmaps that include only some AI-related roadmaps among many non-AI topics.",
+    "reason": "General developer career roadmaps where AI roadmaps are only a small part of the broader education content.",
     "secondary": null,
     "status": "ok",
     "type": "교육자료"
@@ -19,7 +19,7 @@
   "full_name": "nilbuild/developer-roadmap",
   "id": 85077558,
   "language": "TypeScript",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "topics": [
     "angular-roadmap",
     "backend-roadmap",

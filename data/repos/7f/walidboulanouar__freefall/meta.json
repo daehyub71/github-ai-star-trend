@@ -1,0 +1,43 @@
+{
+  "classify": {
+    "at": "2026-12-27",
+    "attempts": 1,
+    "category": "computer-use",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "a2ead8ae35a43b58",
+    "is_ai": true,
+    "reason": "A voice-driven screen agent that operates the desktop using any LLM, i.e. computer-use automation.",
+    "secondary": "multimodal",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-15",
+  "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+  "first_seen": "2026-12-19",
+  "full_name": "walidboulanouar/freefall",
+  "id": 1497050842,
+  "language": "Python",
+  "last_seen": "2026-12-19",
+  "topics": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "desktop-agent",
+    "gemini",
+    "linux",
+    "llm",
+    "macos",
+    "mcp",
+    "open-source",
+    "openai",
+    "screen-agent",
+    "skydive-alternative",
+    "swift",
+    "swiftui",
+    "voice-assistant",
+    "voice-control",
+    "windows"
+  ]
+}

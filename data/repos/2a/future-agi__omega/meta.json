@@ -1,0 +1,33 @@
+{
+  "classify": {
+    "at": "2026-12-27",
+    "attempts": 1,
+    "category": "agent-framework",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "c02e3247d64fba1b",
+    "is_ai": true,
+    "reason": "Omega is a TypeScript framework for building long-running, multi-agent autonomous AI teams, with a built-in memory system.",
+    "secondary": "vectordb-memory",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-10",
+  "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+  "first_seen": "2026-12-19",
+  "full_name": "future-agi/omega",
+  "id": 1490952445,
+  "language": "TypeScript",
+  "last_seen": "2026-12-19",
+  "topics": [
+    "agent-framework",
+    "ai-agents",
+    "autonomous-agents",
+    "mcp",
+    "multi-agent",
+    "open-source",
+    "python",
+    "typescript"
+  ]
+}

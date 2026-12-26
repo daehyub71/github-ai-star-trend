@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-12-20",
+    "at": "2026-12-27",
     "attempts": 1,
     "category": null,
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "69ac098817e273f6",
+    "input_hash": "2ea9406f477de93b",
     "is_ai": false,
-    "reason": "An iOS compatibility layer for Android with no AI features.",
+    "reason": "Runs iOS on Android via a syscall-translating kernel shim, with no AI features.",
     "secondary": null,
     "status": "ok",
     "type": "도구/라이브러리"
@@ -19,10 +19,10 @@
   "full_name": "tiann/iDroid",
   "id": 1489890511,
   "language": "C++",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "topics": [
     "android",
     "ios",
-    "ios-on-android"
+    "virtual-machine"
   ]
 }

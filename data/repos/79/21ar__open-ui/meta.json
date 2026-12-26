@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-27",
+    "attempts": 1,
+    "category": "agent-skills",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "d72ed12670160f07",
+    "is_ai": true,
+    "reason": "A curated library of UI interaction recordings with DESIGN.md guides and an AI.md explicitly designed for AI agents to consume as design reference.",
+    "secondary": null,
+    "status": "ok",
+    "type": "큐레이션 목록"
+  },
+  "created": "2026-12-21",
+  "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+  "first_seen": "2026-12-19",
+  "full_name": "21ar/open-ui",
+  "id": 1505220364,
+  "language": "Python",
+  "last_seen": "2026-12-19",
+  "topics": []
+}

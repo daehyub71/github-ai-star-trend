@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-27",
+    "attempts": 1,
+    "category": "computer-use",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "c6551c99a30a7a5f",
+    "is_ai": true,
+    "reason": "CLI where an AI agent browses a website, captures network traffic, and generates a typed API client, with a skill for coding agents.",
+    "secondary": "agent-skills",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2025-12-23",
+  "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+  "first_seen": "2026-12-19",
+  "full_name": "kalil0321/reverse-api-engineer",
+  "id": 1121759870,
+  "language": "Python",
+  "last_seen": "2026-12-19",
+  "topics": []
+}

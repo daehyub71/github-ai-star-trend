@@ -1,14 +1,14 @@
 {
   "classify": {
-    "at": "2026-12-20",
+    "at": "2026-12-27",
     "attempts": 1,
     "category": "computer-use",
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "c4bde667cc4e8437",
+    "input_hash": "0c435926c6c98046",
     "is_ai": true,
-    "reason": "Desktop app with an AI agent that controls the computer by voice or text using ChatGPT, Gemini Live, or local Ollama/Whisper models.",
+    "reason": "Desktop app with a voice- or text-driven AI agent that controls the computer by clicking, typing and opening apps.",
     "secondary": "multimodal",
     "status": "ok",
     "type": "도구/라이브러리"
@@ -19,7 +19,7 @@
   "full_name": "saadkamal/opensky",
   "id": 1496974666,
   "language": "JavaScript",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "topics": [
     "ai-agent",
     "chatgpt",

@@ -13,6 +13,12 @@
     "status": "ok",
     "type": "도구/라이브러리"
   },
+  "created": "2026-02-03",
+  "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+  "first_seen": "2026-12-19",
   "full_name": "MengTo/Skills",
-  "id": 1148744000
+  "id": 1148744000,
+  "language": "HTML",
+  "last_seen": "2026-12-19",
+  "topics": []
 }

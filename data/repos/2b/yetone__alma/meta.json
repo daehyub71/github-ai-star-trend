@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-27",
+    "attempts": 1,
+    "category": "coding-agent",
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "6e4ebeb1e13c5c49",
+    "is_ai": true,
+    "reason": "A cross-platform GUI client and harness for managing Claude Code, Codex and pi coding agents, with its own multi-provider agent.",
+    "secondary": "ai-apps",
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-24",
+  "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+  "first_seen": "2026-12-19",
+  "full_name": "yetone/alma",
+  "id": 1510069953,
+  "language": "Go",
+  "last_seen": "2026-12-19",
+  "topics": []
+}

@@ -1,0 +1,24 @@
+{
+  "classify": {
+    "at": "2026-12-27",
+    "attempts": 1,
+    "category": null,
+    "confidence": null,
+    "error": null,
+    "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
+    "input_hash": "01ec25befd2cf76b",
+    "is_ai": false,
+    "reason": "This is ESP32 software-defined LTE firmware with no AI or agent features.",
+    "secondary": null,
+    "status": "ok",
+    "type": "도구/라이브러리"
+  },
+  "created": "2026-12-17",
+  "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+  "first_seen": "2026-12-19",
+  "full_name": "jonathanmuller/NoModem",
+  "id": 1500399727,
+  "language": "C",
+  "last_seen": "2026-12-19",
+  "topics": []
+}

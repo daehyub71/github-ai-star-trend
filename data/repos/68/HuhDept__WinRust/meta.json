@@ -1,14 +1,17 @@
 {
+  "aliases": [
+    "Lemxy/WinRust"
+  ],
   "classify": {
-    "at": "2026-12-20",
+    "at": "2026-12-27",
     "attempts": 1,
     "category": null,
     "confidence": null,
     "error": null,
     "fingerprint": "655ac73c4e9ee131:claude-opus-5-5:low",
-    "input_hash": "463587f889998882",
+    "input_hash": "5e0b3bfe1275acb3",
     "is_ai": false,
-    "reason": "A Windows shell replacement written in Rust that advertises no AI features.",
+    "reason": "A Rust Windows shell replacement with no AI features; the AI training notice doesn't make it AI.",
     "secondary": null,
     "status": "ok",
     "type": "도구/라이브러리"
@@ -16,9 +19,9 @@
   "created": "2026-11-17",
   "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
   "first_seen": "2026-12-05",
-  "full_name": "Lemxy/WinRust",
+  "full_name": "HuhDept/WinRust",
   "id": 1461522454,
   "language": "Rust",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-19",
   "topics": []
 }
